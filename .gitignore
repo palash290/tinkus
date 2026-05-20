@@ -12,12 +12,10 @@ yarn-error.log*
 # IDE and OS files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Environment files
-.env
-.env.*
 
 # Test and coverage output
 coverage/
+config.bat
